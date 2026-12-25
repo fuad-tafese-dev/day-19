@@ -1,10 +1,10 @@
-# Python Day 19 — Turtle Events and Turtle Race
+# Python Day 19 — Turtle Events
 
-This is my Day 19 Python practice, focused on event listeners and object state in Turtle graphics.
+This is my Day 19 Python practice, focused on event listeners in Turtle graphics. The exercise in `exersice.py` is an Etch A Sketch: I draw by moving the turtle with the keyboard.
 
-The first exercise, `exersice.py`, is an Etch A Sketch: I move the turtle with the W, A, S, and D keys and clear the screen with C. The second, `exersice_2.py`, is a turtle race — I bet on a color, then six turtles race across the screen moving random distances, and the program tells me if my turtle won.
+W moves forward, S moves backwards, A and D turn left and right, and C clears the screen and sends the turtle back to the center.
 
-This day taught me about higher-order functions, since `screen.onkey()` takes a function as an argument, and about keeping state for many objects at once in the race.
+This day taught me about higher-order functions, since `screen.onkey()` takes a function as an argument and calls it when the key is pressed.
 
 ## How to run it
 
@@ -12,7 +12,8 @@ You need Python. Turtle is built in:
 
 ```
 python exersice.py
-python exersice_2.py
 ```
+
+Click the window first so it has keyboard focus, then use W, A, S, D, and C.
 
 Fuad Tafese — github.com/fuad-tafese-dev
